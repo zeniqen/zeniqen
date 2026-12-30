@@ -1,29 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 275" width="1000" height="275" fill="#f6f5ed" font-family="Arial,Helvetica,sans-serif">
 <style>text{font-weight:600} .mono{font-family:Menlo,Consolas,monospace;font-weight:400;letter-spacing:1px;fill:#b4b6be}
 
-.trail,.crawl,.pulse{animation:walk 22s linear infinite}
-.trail{animation-name:weave;opacity:.45}
-.pulse{animation-name:beat;animation-delay:-1.7s}
+.crawl{transform:translate(34px,${start}px);animation:walk 22s linear infinite}
+.trail{animation:weave 22s linear infinite}
+.journey{animation:dissolve 22s linear infinite}
+.signal,.ripple{opacity:0;animation:signal 22s linear infinite}
+.ripple{animation-name:ripple;stroke:#ff6775;stroke-width:2}
+@keyframes walk{
+$walk
+}
+@keyframes weave{0%{clip-path:inset(0 96.6% 0 0)}81.8182%,100%{clip-path:inset(0 ${end}% 0 0)}}
+@keyframes dissolve{0%,100%{opacity:0}1%,90.9091%{opacity:1}}
+@keyframes signal{0%{opacity:0}1%{opacity:1}6%{opacity:.38}9%,100%{opacity:0}}
+@keyframes ripple{0%{opacity:1;transform:scale(.95);animation-timing-function:cubic-bezier(.23,1,.32,1)}1.8182%,100%{opacity:0;transform:scale(1.5)}}
 .step,.other{animation:step .32s linear alternate infinite}
 .other{animation-delay:-.32s}
 @keyframes step{to{transform:rotate(10deg)}}
-@keyframes walk{0%{opacity:0}3%{opacity:1}94%{transform:translateX(935px);opacity:1}97%,100%{transform:translateX(935px);opacity:0}}
-@keyframes weave{0%{clip-path:inset(0 97% 0 3%)}94%{clip-path:inset(0 3%);opacity:.45}100%{clip-path:inset(0 3%);opacity:0}}
-@keyframes beat{0%,48%,100%{opacity:0}5%,41%{opacity:1}0%{transform:translateX(0)}48%,100%{transform:translateX(820px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="999" height="274" rx="14" fill="#101115" stroke="#303038"/>
 <text x="28" y="43" font-size="25">$total contributions</text>
 <text text-anchor="end" x="970" y="43" class="mono" font-size="18">$period</text>
 $cells
-<g transform="translate(30 73)">
-<path class="trail" d="M0 0H960M0 0Q24 9 48 0L24 15ZM48 0Q72 9 96 0L72 15ZM96 0Q120 9 144 0L120 15ZM144 0Q168 9 192 0L168 15ZM192 0Q216 9 240 0L216 15ZM240 0Q264 9 288 0L264 15ZM288 0Q312 9 336 0L312 15ZM336 0Q360 9 384 0L360 15ZM384 0Q408 9 432 0L408 15ZM432 0Q456 9 480 0L456 15ZM480 0Q504 9 528 0L504 15ZM528 0Q552 9 576 0L552 15ZM576 0Q600 9 624 0L600 15ZM624 0Q648 9 672 0L648 15ZM672 0Q696 9 720 0L696 15ZM720 0Q744 9 768 0L744 15ZM768 0Q792 9 816 0L792 15ZM816 0Q840 9 864 0L840 15ZM864 0Q888 9 912 0L888 15ZM912 0Q936 9 960 0L936 15Z" stroke="#dddce4" stroke-width="1" fill="none"/>
+<g class="journey">
+<g class="trail">
+<rect width="1000" height="275" fill="none"/>
+<path d="$web " stroke="#adb2c4" stroke-width="1" opacity=".42" fill="none"/>
+<path d="$path" stroke="#d5d6de" stroke-width="1.4" opacity=".72" fill="none"/>
+</g>
+<g fill="none" stroke="#ff98a2" stroke-width="1.2">$markers</g>
 <g class="crawl"><g transform="rotate(-90)" color="#f6f5ed"><g stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <g class="step"><path d="M-2 -3L-9 -8L-10 -14M2 -2L11 -4L15 -10M-3 3L-11 4L-15 10M2 3L8 9L9 15"/></g>
 <g class="other"><path d="M2 -3L9 -8L10 -14M-2 -2L-11 -4L-15 -10M3 3L11 4L15 10M-2 3L-8 9L-9 15"/></g></g>
 <ellipse cy="-4" rx="5.5" ry="7" fill="currentColor"/><circle cy="4" r="4" fill="currentColor"/>
 <path d="M-2.5 -7H2.5L-2.5 -1H2.5" fill="none" stroke="#111" stroke-width="1.2"/></g></g></g>
-<g transform="translate(34 73)" fill="none" stroke="#f43147" stroke-width="2">
-<path class="pulse" d="M0 0H36L41 -6L48 12L55 -17L63 4L68 0H103"/></g>
 <text x="28" y="254" class="mono" font-size="17">$months</text>
 <text x="784" y="254" class="mono" font-size="16">LESS</text>
 <rect x="832" y="240" width="15" height="15" rx="3" fill="#26252b"/><rect x="850" y="240" width="15" height="15" rx="3" fill="#56202c"/><rect x="868" y="240" width="15" height="15" rx="3" fill="#942336"/><rect x="886" y="240" width="15" height="15" rx="3" fill="#da293f"/><rect x="904" y="240" width="15" height="15" rx="3" fill="#ff5361"/>

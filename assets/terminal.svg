@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 490 216" width="490" height="216" fill="#f6f5ed" font-family="Arial,Helvetica,sans-serif">
 <style>text{font-weight:600} .mono{font-family:Menlo,Consolas,monospace;font-weight:400;letter-spacing:1px;fill:#b4b6be}
 
+#caret{opacity:0;animation:blink 500ms steps(1) 1.55s 2}
+@keyframes blink{0%{opacity:1}60%,100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="489" height="215" rx="14" fill="#101115" stroke="#303038"/><text x="28" y="62" font-size="28" class="mono" style="fill:#f6f5ed">$ wtmt</text>
 <text text-anchor="end" x="414" y="53" class="mono" font-size="18">Python</text>
 <path d="M437 53L455 35M437 35H455V53" fill="none" stroke="#f43147" stroke-width="3"/>
 <text x="28" y="136" font-size="34" letter-spacing="-1">WhoTouchedMyTarball</text>
 <text x="28" y="180" font-size="24" style="font-weight:400;fill:#bbbcc4">Package integrity checks</text>
+<rect id="caret" x="143" y="39" width="14" height="26" fill="#ff4258"/>
 </svg>

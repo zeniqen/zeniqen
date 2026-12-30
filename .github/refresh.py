@@ -1,5 +1,6 @@
 """Run from the repo root with an authenticated GitHub CLI."""
 import json
+from silk import silk
 import re
 import subprocess
 from datetime import date, timedelta
@@ -49,7 +50,7 @@ for i, (day, when) in enumerate(zip(days, dates)):
 first, last = dates[0], dates[-1]
 period = f"{first:%d %b %Y} – {last:%d %b %Y}".upper()
 template = Template(Path(".github/activity.svg.template").read_text())
-svg = template.substitute(total=total, period=period, cells="\n".join(cells), months="".join(months))
+svg = template.substitute(**silk(days, offset), total=total, period=period, cells="\n".join(cells), months="".join(months))
 graph = ElementTree.fromstring(svg)
 assert len(graph.findall(".//{*}rect[@width='14']")) == len(days)
 assert svg.count(" contributions</text>") == 1 and f">{total} contributions</text>" in svg
