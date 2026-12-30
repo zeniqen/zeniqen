@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 30" width="1000" height="30" fill="#f6f5ed" font-family="Arial,Helvetica,sans-serif">
+<style>text{font-weight:600} .mono{font-family:Menlo,Consolas,monospace;font-weight:400;letter-spacing:1px;fill:#b4b6be}
+.fire{animation:shoot 8s cubic-bezier(.23,1,.32,1) infinite}
+@keyframes shoot{0%{clip-path:inset(0 50%);opacity:0}2%{opacity:1}18%,75%{clip-path:inset(0);opacity:.7}100%{clip-path:inset(0);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><path id="silk" d="M0 15H500M0 15Q180 16 263 2Q330 16 500 15M242 6Q263 9 286 6M200 10Q264 18 318 10M0 15Q338 11 404 28Q430 17 500 15M383 24Q401 19 423 23"/></defs>
+<g fill="none" stroke="#92949f"><path d="M0 15H1000" opacity=".25"/>
+<g class="fire"><use xlink:href="#silk"/><use xlink:href="#silk" transform="translate(1000) scale(-1 1)"/></g></g>
+<path fill="#f43147" d="M491 15L500 9L509 15L500 21Z"/>
+</svg>
