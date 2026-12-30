@@ -1,0 +1,33 @@
+name: Refresh contribution graph
+
+on:
+  schedule:
+    - cron: '30 0 * * *' # 06:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh-activity
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Render the contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/refresh.py
+      - name: Publish changes
+        run: |
+          git add assets/activity.svg README.md
+          if git diff --cached --quiet; then
+            echo "Graph already current"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution graph'
+          git push
