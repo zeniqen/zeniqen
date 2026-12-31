@@ -20,6 +20,6 @@
 
 <h3>Spider-Sense</h3>
 
-<a href="https://github.com/zeniqen?tab=overview"><img src="assets/activity.svg" alt="393 GitHub contributions from 28 December 2025 to 30 December 2026" width="100%"></a>
+<a href="https://github.com/zeniqen?tab=overview"><img src="assets/activity.svg" alt="393 GitHub contributions from 28 December 2025 to 31 December 2026" width="100%"></a>
 
 <img src="assets/footer.svg" alt="" width="100%">
