@@ -79,7 +79,7 @@
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="999" height="274" rx="14" fill="#101115" stroke="#303038"/>
 <text x="28" y="43" font-size="25">393 contributions</text>
-<text text-anchor="end" x="970" y="43" class="mono" font-size="18">28 DEC 2025 – 01 JAN 2027</text>
+<text text-anchor="end" x="970" y="43" class="mono" font-size="18">28 DEC 2025 – 02 JAN 2027</text>
 <rect x="27" y="101" width="14" height="14" rx="3" fill="#26252b"/>
 <rect x="27" y="119" width="14" height="14" rx="3" fill="#26252b"/>
 <rect x="27" y="137" width="14" height="14" rx="3" fill="#26252b"/>
@@ -450,6 +450,7 @@
 <rect x="963" y="155" width="14" height="14" rx="3" fill="#56202c"/>
 <rect x="963" y="173" width="14" height="14" rx="3" fill="#26252b"/>
 <rect x="963" y="191" width="14" height="14" rx="3" fill="#26252b"/>
+<rect x="963" y="209" width="14" height="14" rx="3" fill="#26252b"/>
 <g class="journey">
 <g class="trail">
 <rect width="1000" height="275" fill="none"/>
